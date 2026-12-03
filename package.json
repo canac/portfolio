@@ -18,8 +18,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "fmt": "oxfmt",
-    "fmt:check": "oxfmt --check"
+    "fmt": "oxfmt --write .",
+    "fmt:check": "oxfmt --check ."
   },
   "devDependencies": {
     "@astrojs/compiler-rs": "^0.5.2",
